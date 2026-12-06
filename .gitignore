@@ -1,0 +1,10 @@
+# secrets
+.env
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+Thumbs.db
