@@ -1,24 +1,22 @@
-# Data Analysis for Investments: NIFTY 50 Portfolios & ARIMA Forecasting of TCS
+# Stock Market Data Analysis & Forecasting
 
-*Team project (8 students) · Department of Mathematics, BITS Pilani · Supervised by Prof. Sumanta Pasari · Aug – Dec 2024*
+Team project (8 students) · Department of Mathematics, BITS Pilani · Course: Data Analysis for Investments · Supervisor: Prof. Sumanta Pasari · Aug – Dec 2024
 
-## The question
-How should an Indian retail investor think about risk and return in the NIFTY 50, and **how far ahead can a simple, well-specified time-series model forecast a large-cap stock's price?**
+## Overview
+An analysis of the Indian equity market using NIFTY 50 data, with an ARIMA model to forecast TCS stock prices.
 
-## What we did
-1. **Market and risk basics:** NIFTY 50 index method, benchmark comparison, Sharpe ratio and historical volatility ranges
-2. **Risk-tiered portfolios:** built conservative, intermediate and growth portfolios and compared their risk-adjusted returns
-3. **Forecasting TCS stock:**
-   - Tested stationarity (Augmented Dickey-Fuller) and checked the distribution (Anderson-Darling)
-   - Used ACF/PACF plots and compared ARIMA with SARIMA; chose ARIMA because there was no meaningful seasonality
-   - Compared a manual ARIMA(1,1,1) with automated selection (`auto_arima`, which picked ARIMA(1,0,0)), then forecast the next four trading days
+## Report
+- [Full project report (PDF, 23 pages)](report/Data_Analysis_for_Investments.pdf)
 
-## Why it matters
-It shows how simple, well-specified statistical models and clear risk metrics can support retail investment decisions. I later applied this directly in my work on FinEase, a retail investment app.
+## What the report covers
+1. **Market basics:** NSE, NIFTY 50 index method, benchmark returns, Sharpe ratio and historical volatility
+2. **Portfolios:** conservative, intermediate and growth portfolios and their risk/return
+3. **Return patterns:** average returns by weekday and by week of the month
+4. **Forecasting TCS:**
+   - Stationarity check (Augmented Dickey-Fuller test) and distribution check (Anderson-Darling test)
+   - ACF/PACF plots and a comparison of ARIMA vs SARIMA (ARIMA chosen, as there was no clear seasonality)
+   - Manual ARIMA(1,1,1) compared with automated selection (`auto_arima`, which selected ARIMA(1,0,0)), then short-term forecasts
 
-## Files
-- [`report/Data_Analysis_for_Investments.pdf`](report/Data_Analysis_for_Investments.pdf): full 23-page project report
+**Tools:** Python, pandas, statsmodels, pmdarima, Matplotlib
 
-**Methods & tools:** Python · pandas · statsmodels · pmdarima · ADF test · ARIMA/SARIMA · Sharpe ratio
-
-*Team: Abhilash Chandrasekar, Yashovardhan Naik, Tanishq Rulania, Adarsh Mishra, Yash Kumar, Jayant Aggarwal, Kushagra Singhvi, Vishnu Goyal.*
+**Team:** Abhilash Chandrasekar, Yashovardhan Naik, Tanishq Rulania, Adarsh Mishra, Yash Kumar, Jayant Aggarwal, Kushagra Singhvi, Vishnu Goyal
